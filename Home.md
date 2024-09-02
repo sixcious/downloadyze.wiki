@@ -1,7 +1,7 @@
 Welcome to the Downloadyze Help Guide!
 
 ### Getting Started
-1. Learn the [Basics on how to use URLI](https://github.com/sixcious/downloadyze/wiki/Basics)
+1. Learn the [Basics on how to use Downloadyze](https://github.com/sixcious/downloadyze/wiki/Basics)
 2. Learn about [Selectors and XPath](https://github.com/sixcious/downloadyze/wiki/Paths-(Selector,-XPath,-JS-Path))
 3. Allow Access to [Private or Incognito Windows](https://github.com/sixcious/downloadyze/wiki/Private-or-Incognito-Windows) or [Local Files](https://github.com/sixcious/downloadyze/wiki/Local-Files) **(Optional)**
 
