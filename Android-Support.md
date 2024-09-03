@@ -8,7 +8,7 @@ Mobile support is still very much experimental. The UI may not look great and so
 2. Add [Downloadyze](https://chromewebstore.google.com/detail/downloadyze/bhmadppkfhoofholcdndbcodfomajacf) from the Chrome Web Store
 
 ## Firefox
-Firefox doesn't yet support the `chrome.downloads` API so Downloadyze is not currently compatible with it.
+Firefox for Android doesn't support the `chrome.downloads` API yet so Downloadyze is not currently compatible with it.
 
 ## Edge Canary
 1. Install [Microsoft Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary) from the Google Play Store
