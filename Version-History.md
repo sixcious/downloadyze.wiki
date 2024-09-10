@@ -1,4 +1,4 @@
-#### Version 3
+## Version 3
 **The 3-Modes Edition**  
 **2024-09-01**
 
@@ -21,7 +21,7 @@
 - Improve performance for the Download Preview Table by bringing code from the Content Script to the Popup
 - New app icon that uses FontAwesome 5 SVG
 
-#### Version 0.2
+## Version 0.2
 **2022-02-02**
 - Rename from Downloadyze to Downloadyze - A Multiple Page Downloader
 - Improve stability of downloading files
@@ -29,6 +29,6 @@
 - Improve UI with collapsible drawer
 - Other minor changes
 
-#### Version 0.1
+## Version 0.1
 **2022-01-16**
 - First release
