@@ -1,9 +1,7 @@
-# Version History
-
 #### Version 3 (The 3-Modes Edition)
 **2024-09-01**
 
-###### Major Changes
+**Major Changes**
 - Update to Manifest V3 (App completely rewritten)
 - New Multi Tab Download Mode
 - New Download MHTML (Web Page) Option
@@ -13,7 +11,7 @@
 - New algorithm to find more downloadable URLs by checking all iframes on the page
 - New dark mode and updated Material Design UI
 
-###### Minor Changes
+**Minor Changes**
 - Improve subfolder filename algorithm to avoid Invalid Filename errors and properly encode spaces (e.g. `%20`)
 - Improve style attribute url checking by using `window.getComputedStyle`
 - Improve attribute checking by checking for both `element[attribute]` and `element.getAttribute(attribute)` (Both are needed)
