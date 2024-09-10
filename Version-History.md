@@ -1,4 +1,5 @@
-#### Version 3 (The 3-Modes Edition)
+#### Version 3
+**The 3-Modes Edition**  
 **2024-09-01**
 
 **Major Changes**
