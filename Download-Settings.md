@@ -5,7 +5,7 @@ Downloadyze's download settings are all managed in its UI Window, but it also us
 3. If present, clear the setting, "Open certain file types immediately after downloading"
 4. If present, unselect the setting, "Show downloads when they're done"
 
-To manage your download settings, inside Downloadyze you can either go to the OPTIONS > DOWNLOAD section and click the Download Settings Button or follow the below instructions depending on your browser:
+To manage your download settings, please follow the below instructions depending on your browser:
 
 ## Chrome
 1. Navigate your browser to `chrome://settings/downloads`
