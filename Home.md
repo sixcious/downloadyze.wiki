@@ -4,9 +4,16 @@ Welcome to the Downloadyze Help Guide!
 
 ### Getting Started
 1. Set your [Download Settings](https://github.com/sixcious/downloadyze/wiki/Download-Settings) (Disable the "Ask where to save each file" prompt)
-1. Learn about [Actions](https://github.com/sixcious/downloadyze/wiki/Actions)
-2. Learn about [Paths](https://github.com/sixcious/downloadyze/wiki/Paths)
-3. Allow Access to [Private Windows](https://github.com/sixcious/downloadyze/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/downloadyze/wiki/Local-Files) **(Optional)**
+2. Learn about [Actions](https://github.com/sixcious/downloadyze/wiki/Actions)
+3. Learn about [Paths](https://github.com/sixcious/downloadyze/wiki/Paths)
+4. Allow Access to [Private Windows](https://github.com/sixcious/downloadyze/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/downloadyze/wiki/Local-Files) **(Optional)**
+
+### Downloading Complex Videos
+Downloadyze can't currently download complex videos or streams and can't download videos from YouTube, so please use a dedicated video downloader instead. Downloading complex videos is a feature that's currently being developed and will hopefully be added to Downloadyze in the future. Sorry for the inconvenience!
+
+Examples of videos Downloadyze can't currently download:
+- `blob` URLs
+- Videos that play in a `canvas` element
 
 ### Report an Issue
 Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/downloadyze/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
