@@ -3,8 +3,9 @@ Welcome to the Downloadyze Help Guide!
 (This Help Guide is still in-progress; apologies for the inconvenience.)
 
 ### Getting Started
-1. Set your [Download Settings](https://github.com/sixcious/downloadyze/wiki/Download-Settings) (Disable the "Ask where to save each file" prompt)
-2. Learn about [Actions](https://github.com/sixcious/downloadyze/wiki/Actions)
+1. Set your [Browser Download Settings](https://github.com/sixcious/downloadyze/wiki/Browser-Download-Settings) (Disable the "Ask where to save each file" prompt)
+2. Configure [Downloadyze's Download Settings](https://github.com/sixcious/downloadyze/wiki/Downloadyze-Download-Settings)
+2. Learn about [Multi Page Actions](https://github.com/sixcious/downloadyze/wiki/Actions)
 3. Learn about [Paths](https://github.com/sixcious/downloadyze/wiki/Paths)
 4. Allow Access to [Private Windows](https://github.com/sixcious/downloadyze/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/downloadyze/wiki/Local-Files) **(Optional)**
 
