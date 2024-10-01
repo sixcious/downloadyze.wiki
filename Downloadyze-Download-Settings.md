@@ -31,10 +31,13 @@ There are seven Download Strategies available and one Download Strategy that req
 The download delay will delay the download request per file by the number of milliseconds (ms) set. It's recommended to use a low seconds value because a value that is too high (such as over 30 seconds) may cause the browser to terminate the background process due to inactivity. Chrome currently enforces about a 30 second maximum. A maximum of 20 seconds is enforced for this reason.
 
 #### Subfolder
-Enter the name of the subfolder you want Downloadyze to download files to. It's important to note that if the filename is missing from the URL, the file will be downloaded to your main folder instead of the subfolder.
+Downloadyze isn't allowed to download files to anywhere other than the location you set in your [Browser Download Settings](https://github.com/sixcious/downloadyze/wiki/Browser-Download-Settings). However, it can save files under different subfolders inside your main download location folder. You can enter the name of the subfolder you want Downloadyze to download files to. It's important to note that if the filename is missing from the URL, the file will be downloaded to your main folder instead of the subfolder.
+
+###### Multi Mode and Subfolders
+If you are using Multi Page or Multi Tab mode and you include a number in the Subfolder name, Downloadyze will auto-increment the number and save each page in its own subfolder.
 
 #### URL Includes and URL Excludes Text Filters
-These inputs allow you to further filter which URLs Downloadyze should download based on the URL. They are technically regular expressions.
+These inputs allow you to further filter which URLs Downloadyze should download based on the URL. They are technically regular expressions, so if you want to match special regex characters literally like `.` or `?`, you'll want to prefix them with a `\` i.e. `\.` or `\?`.
 
 For more complex use-cases, you can use pipe operators (`|`) or commas (`,`) to separate multiple filters in one input. Here are some examples showing the differences between the two types of multiple filters.
 
