@@ -36,10 +36,10 @@ Enter the name of the subfolder you want Downloadyze to download files to. It's 
 #### URL Includes and URL Excludes Text Filters
 These inputs allow you to further filter which URLs Downloadyze should download based on the URL. They are technically regular expressions.
 
-For more complex use-cases, you can use pipe operators (`|`) or commas (`,`) to separate multiple filters in one input. Here are some examples showing the differences between the two types of multiple filters:
+For more complex use-cases, you can use pipe operators (`|`) or commas (`,`) to separate multiple filters in one input. Here are some examples showing the differences between the two types of multiple filters.
 
-**Multiple Filters Example (OR Matching)**
-`thumb|small|preview` - This filter will only match URLs that have the word `thumb`, `small`, OR `preview` in them. The URL only needs to have one of the three words to match (i.e. an OR match).
+###### Multiple Filters Example (OR Matching)
+`thumb|small|preview` - This filter will only match URLs that have the word `thumb`, `small`, OR `preview` in them. In other words, the URL only needs to have one of the three words to match (i.e. an OR match).
 
-**Multiple Filters Example (AND Matching)**
-`bad,error,invalid` - This filter will only match URLs have all the words: `bad`, `error`, AND `invalid` in them. If one of the words is missing, it won't match (i.e. an AND match).
+###### Multiple Filters Example (AND Matching)
+`bad,error,invalid` - This filter will only match URLs have all the words: `bad`, `error`, AND `invalid` in them. In other words, if one of the words is missing, it won't match (i.e. it must be an AND match).
