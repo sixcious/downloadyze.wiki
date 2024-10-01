@@ -1,0 +1,45 @@
+When you click on Downloadyze's Toolbar Icon, you'll be shown a UI Window that shows Downloadyze's download settings for the current tab/page.
+
+This is the general order of the settings you'll want to set:
+1. Set the Download Mode
+2. Set the Download Strategy
+3. Set the Download Options
+4. Manage the Download Preview Table Selections and/or set the Auto Options (Optional)
+5. Click the ACCEPT Button
+
+## Download Mode
+There are three Download Modes available:
+1. Single Page - Only downloads files from the current page you're on
+2. Multi Page - Downloads files from the current page and then performs a Multi Action to go to the next page and downloads its files
+3. Multi Tab - Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of Auto Seconds set 
+
+## Download Strategy
+There are seven Download Strategies available and one Download Strategy that requires Special Mode. You can hover over the ? Button next to the Download Strategy dropdown to find out more details about each strategy.
+
+1. Type - Downloads files by a general category/type, such as "Image" (which could encompass both .jpg and .png file extensions, for example)
+2. File extensions - Shows a list of all available file extensions found on the page and allows you to select which extensions to download (e.g. .jpg)
+3. Tags - Download files by the HTML tags; for example `<img>` for images
+4. Attributes - Download files by their HTML tag attributes (rarely needed)
+5. Path or Picker - Download a URL by using the Element Picker to pick it on the page or by entering a CSS Selector or XPath expression
+6. All URLs - Pre-selects all URLs to download, allowing you to filter just based on the URL Includes and URL Excludes text filters
+7. Web Page - Downloads an HTML (Text) or MHTML (Single File, Complete) file of the web page
+8. Screenshot - Captures and downloads a screenshot of the page (Special Mode Only)
+
+## Download Options
+
+#### Download Delay
+The download delay will delay the download request per file by the number of milliseconds (ms) set. It's recommended to use a low seconds value because a value that is too high (such as over 30 seconds) may cause the browser to terminate the background process due to inactivity. Chrome currently enforces about a 30 second maximum. A maximum of 20 seconds is enforced for this reason.
+
+#### Subfolder
+Enter the name of the subfolder you want Downloadyze to download files to. It's important to note that if the filename is missing from the URL, the file will be downloaded to your main folder instead of the subfolder.
+
+#### URL Includes and URL Excludes Text Filters
+These inputs allow you to further filter which URLs Downloadyze should download based on the URL. They are technically regular expressions.
+
+For more complex use-cases, you can use pipe operators (`|`) or commas (`,`) to separate multiple filters in one input. Here are some examples showing the differences between the two types of multiple filters:
+
+**Multiple Filters Example (OR Matching)**
+`thumb|small|preview` - This filter will only match URLs that have the word `thumb`, `small`, OR `preview` in them. The URL only needs to have one of the three words to match (i.e. an OR match).
+
+**Multiple Filters Example (AND Matching)**
+`bad,error,invalid` - This filter will only match URLs have all the words: `bad`, `error`, AND `invalid` in them. If one of the words is missing, it won't match (i.e. an AND match).
