@@ -8,22 +8,43 @@ This is the general order of the settings you'll want to set:
 5. Click the ACCEPT Button
 
 ## Download Mode
-There are three Download Modes available:
-1. Single Page - Only downloads files from the current page/tab you're on
-2. Multi Page - Downloads files from the current page and then performs a [Multi Action](https://github.com/sixcious/downloadyze/wiki/Actions) to go to the next page and downloads its files
-3. Multi Tab - Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of [Auto Seconds](https://github.com/sixcious/downloadyze/wiki/Auto) set before downloading the next tab
+There are three Download Modes you can choose from in the navigation drawer on the left hand-side of the app.
+
+#### Single Page
+This mode only downloads files from the current page/tab you're on.
+
+#### Multi Page
+Downloads files from the current page and then performs a [Multi Action](https://github.com/sixcious/downloadyze/wiki/Actions) to go to the next page and downloads its files.
+
+#### Multi Tab
+Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of [Auto Seconds](https://github.com/sixcious/downloadyze/wiki/Auto) set before downloading the next tab
 
 ## Download Strategy
-There are seven Download Strategies available and one Download Strategy that requires Special Mode. You can hover over the ? Button next to the Download Strategy dropdown to find out more details about each strategy.
+There are seven Download Strategies available and one Download Strategy that requires Special Mode. You can hover over the `? Button` next to the Download Strategy dropdown to find out more details about each strategy.
 
-1. Type - Downloads files by a general category/type, such as "Image" (which could encompass both .jpg and .png file extensions, for example)
-2. File extensions - Shows a list of all available file extensions found on the page and allows you to select which extensions to download (e.g. .jpg)
-3. Tags - Download files by the HTML tags; for example `<img>` for images
-4. Attributes - Download files by their HTML tag attributes (rarely needed)
-5. Path or Picker - Download a URL by using the Element Picker to pick it on the page or by entering a CSS Selector or XPath expression
-6. All URLs - Pre-selects all URLs to download, allowing you to filter just based on the URL Includes and URL Excludes text filters
-7. Web Page - Downloads an HTML (Text) or MHTML (Single File, Complete) file of the web page
-8. Screenshot - Captures and downloads a screenshot of the page (Special Mode Only)
+#### Type
+Downloads files by a general category/type, such as "Image" (which could encompass both .jpg and .png file extensions, for example).
+
+#### File extensions
+Shows a list of all available file extensions found on the page and allows you to select which extensions to download (e.g. .jpg).
+
+#### Tags
+Download files by the HTML tags; for example `<img>` for images.
+
+#### Attributes
+Download files by their HTML tag attributes (rarely needed).
+
+#### Path or Picker
+Download a URL by using the Element Picker to pick it on the page or by entering a CSS Selector or XPath expression.
+
+#### All URLs
+Pre-selects all URLs to download, allowing you to filter just based on the URL Includes and URL Excludes text filters (see section below).
+
+#### Web Page
+Downloads an HTML (Text) or MHTML (Single File, Complete) file of the web page.
+
+#### Screenshot
+Captures and downloads a screenshot of the page (Special Mode Only).
 
 ## Download Options
 
