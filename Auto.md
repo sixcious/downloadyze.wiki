@@ -1,6 +1,6 @@
 To start an AUTO session, you can toggle on the `AUTO Switch` in the bottom-left area of the UI Window, set the Auto Settings, and then click the `ACCEPT Button`.
 
-Downloadyze Only: AUTO is only relevant when you are using the Multi Page mode. (Multi Tab mode uses the Auto Seconds you have previously set as the number of seconds to wait before downloading the next tab, but does not need AUTO enabled to function.)
+Downloadyze Only: AUTO is only relevant when you are using Multi Page mode. (Multi Tab mode uses the Auto Seconds you have previously set as the number of seconds to wait before downloading the next tab, but does not need AUTO enabled to function.)
 
 ## Auto Settings
 
