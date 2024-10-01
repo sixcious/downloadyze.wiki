@@ -9,7 +9,7 @@ This is the general order of the settings you'll want to set:
 
 ## Download Mode
 There are three Download Modes available:
-1. Single Page - Only downloads files from the current page you're on
+1. Single Page - Only downloads files from the current page/tab you're on
 2. Multi Page - Downloads files from the current page and then performs a Multi Action to go to the next page and downloads its files
 3. Multi Tab - Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of Auto Seconds set 
 
