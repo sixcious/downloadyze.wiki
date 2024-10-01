@@ -1,4 +1,4 @@
-When you click on Downloadyze's Toolbar Icon, you'll be shown a UI Window that shows Downloadyze's download settings for the current tab/page.
+When you click on Downloadyze's Toolbar Icon, you'll be shown a UI Window that shows the download settings for the current tab/page.
 
 This is the general order of the settings you'll want to set:
 1. Set the Download Mode
