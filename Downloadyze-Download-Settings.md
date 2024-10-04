@@ -66,4 +66,4 @@ For more complex use-cases, you can use pipe operators (`|`) or commas (`,`) to 
 `thumb|small|preview` - This filter will only match URLs that have the word `thumb`, `small`, OR `preview` in them. In other words, the URL only needs to have one of the three words to match (i.e. an OR match).
 
 ###### Multiple Filters Example (AND Matching)
-`bad,error,invalid` - This filter will only match URLs have all the words: `bad`, `error`, AND `invalid` in them. In other words, if one of the words is missing, it won't match (i.e. it must be an AND match).
+`bad,error,invalid` - This filter will only match URLs that have all the words: `bad`, `error`, AND `invalid` in them. In other words, if one of the words is missing, it won't match (i.e. it must be an AND match).
