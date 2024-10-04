@@ -17,7 +17,7 @@ This mode only downloads files from the current page/tab you're on.
 Downloads files from the current page and then performs a [Multi Action](https://github.com/sixcious/downloadyze/wiki/Actions) to go to the next page and downloads its files.
 
 #### Multi Tab
-Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of [Auto Seconds](https://github.com/sixcious/downloadyze/wiki/Auto) set before downloading the next tab
+Downloads from each tab in the current browser window  using the settings you set. Downloadyze will wait the number of [Auto Seconds](https://github.com/sixcious/downloadyze/wiki/Auto) set before downloading the next tab.
 
 ## Download Strategy
 There are seven Download Strategies available and one Download Strategy that requires Special Mode. You can hover over the `? Button` next to the Download Strategy dropdown to find out more details about each strategy.
