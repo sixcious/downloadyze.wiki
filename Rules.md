@@ -1,7 +1,7 @@
 Rules allow Downloadyze to download files from sites that require special handling. Downloadyze can automatically detect when this is needed and add rules for you using its unique algorithm. You can also manually add rules too.
 
 ## Special Handling
-Each time you download a file, some sites may check for certain values in your download request or they will issue a `FORBIDDEN` response. Saving rules allow Downloadyze to remember these sites (URL domains) and add the values they need.
+Whenever you make a request to download a file from a website, the site may check for certain values in your download request or they will issue a `FORBIDDEN` response. Saving rules allow Downloadyze to remember these sites (URL domains) and add the values they need.
 
 ## Automatic Rules
 Downloadyze can automatically detect when sites require special handling and add the values the site is looking for using its unique algorithm. This means you don't have to understand Rules and can let Downloadyze handle them for you on-demand.
