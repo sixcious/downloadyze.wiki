@@ -1,6 +1,14 @@
+## Version 3.1
+*2024-12-18*
+
+- New Pattern Auto Detect Algorithm
+- New Auto Pause Button Option
+- New Special Internal Shortcuts
+- Multi Page Filename Bug Fix
+
 ## Version 3
 **The 3-Modes Edition**  
-**2024-09-01**
+*2024-09-01*
 
 **Major Changes**
 - Update to Manifest V3 (App completely rewritten)
@@ -22,7 +30,7 @@
 - New app icon that uses FontAwesome 5 SVG
 
 ## Version 0.2
-**2022-02-02**
+*2022-02-02*
 - Rename from Downloadyze to Downloadyze - A Multiple Page Downloader
 - Improve stability of downloading files
 - Make file extension algorithm case-insensitive
@@ -30,5 +38,5 @@
 - Other minor changes
 
 ## Version 0.1
-**2022-01-16**
+*2022-01-16*
 - First release
