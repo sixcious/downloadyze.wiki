@@ -12,7 +12,7 @@ Welcome to the Downloadyze Help Guide!
 ### Known Issues 
 
 ##### Downloading Complex Videos
-Downloadyze can't currently download complex videos or streams and can't download videos from YouTube, so please use a dedicated video downloader instead. Downloading complex videos is a feature that's currently being developed and will hopefully be added to Downloadyze in the future. Thank you for your patience and sorry for the inconvenience.
+Downloadyze can't currently download complex videos or streams and can't download videos from YouTube, so please use a dedicated video downloader instead for the time being. Sorry for the inconvenience.
 
 Examples of videos Downloadyze can't currently download:
 - `blob` URLs
