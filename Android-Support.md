@@ -1,11 +1,7 @@
-Chrome for Android doesn't currently support extensions; however, other Android browsers like Kiwi, Firefox, and Edge Canary do support them.
+Chrome for Android doesn't currently support extensions; however, other Android browsers like Firefox and Edge Canary do support them.
 
 **Important Note**  
 Mobile support is still very much experimental. The UI may not look great and some features may not work correctly.
-
-## Kiwi
-1. Install [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser) from the Google Play Store
-2. Add [Downloadyze](https://chromewebstore.google.com/detail/downloadyze/bhmadppkfhoofholcdndbcodfomajacf) from the Chrome Web Store
 
 ## Firefox
 Firefox for Android doesn't support the `chrome.downloads` API yet so Downloadyze is not currently compatible with it.
