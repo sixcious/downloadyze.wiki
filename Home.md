@@ -21,6 +21,9 @@ Examples of videos Downloadyze can't download:
 ##### Managing Downloads
 Downloadyze doesn't yet have a fully featured UI that allows you to view and manage your current downloads, but this feature is being developed and will be included in a future update. For now, you can use your browser's default download management screen by clicking the Manage Downloads button in the bottom-right part of the UI Window Setup screen or you can try using another downloader. You can also always stop and cancel any current downloads in Downloadyze by clicking the Stop button in the UI Window. Thank you for your patience and sorry for the inconvenience.
 
+### Crawling Multiple Pages
+Downloadyze is set up to cover most practical use-cases to download multiple pages, but it is not a URL Crawler. If you need to download multiple pages that are not linked together in a meaningful way (via a next link, incrementable sequence, or a button click), or if the pages are on different "levels" or directories, then you'll need to use a URL Crawler first (such as [Scrapy](https://scrapy.org/) or something similar) to grab the list of pages (URLs) that you want to download. You can then feed that list of URLs to Downloadyze using its "URL List" action.
+
 ### Report an Issue
 Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/downloadyze/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
