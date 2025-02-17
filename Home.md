@@ -25,12 +25,6 @@ Downloadyze doesn't yet have a fully featured UI that allows you to view and man
 Downloadyze is set up to cover most practical use-cases to download multiple pages, but it is not a URL Crawler. If you need to download multiple pages that are not linked together in a meaningful way (via a next link, incrementable sequence, or a button click), or if the pages are on different "levels" or directories, then you'll need to use a URL Crawler first (such as [Scrapy](https://scrapy.org/) or something similar) to grab the list of pages (URLs) that you want to download. You can then feed that list of URLs to Downloadyze using its "URL List" action.
 
 ### Report an Issue
-Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/downloadyze/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
-
-### Other Ways to Get Help
-You can also ask (or help answer!) questions by joining the Discord. If you need help with web development concepts — such as creating the right Selector or XPath for the Next Link — you can also try asking your question on Stack Overflow.
-
-- [Discord](https://discord.gg/cZmZfg3prR)
-- [Stack Overflow](https://stackoverflow.com/)
+Is something not working right or do you have a question or feature request? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/downloadyze/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
 Thanks for using Downloadyze. ❤️ 
