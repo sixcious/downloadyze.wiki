@@ -6,7 +6,7 @@
 - New Special Internal Shortcuts
 - Multi Page Filename Bug Fix
 
-## Version 3
+## Version 3.0
 *Released on 09/01/2024*
 
 - Update to Manifest V3 (App completely rewritten)
