@@ -1,3 +1,15 @@
+## Version 5
+*Released on 09/05/2025*
+
+- New Download PDF option (Multi-Page Special) (Chrome/Edge Only)
+- New Crawl URLs action (Special)
+- New Download by Text Strategy and Text column in the preview table
+- New Background fallback on sites where the content script may not be injected (Auto and Mutli Actions)
+- New Auto Notification option
+- The Click Element Auto Detect option is now unlocked for you
+- Fixed bug involving filenames not being decoded properly
+- Fixed bug involving filenames with multiple period/dot characters
+
 ## Version 3.1
 *Released on 12/18/2024*
 
